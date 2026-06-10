@@ -2,8 +2,11 @@
   "name": "Replica",
   "tree": {
     "$path": "src",
-    "DevPackages": {
-      "$path": "DevPackages"
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Packages": {
+        "$path": "DevPackages"
+      }
     }
   }
 }
