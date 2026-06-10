@@ -1,5 +1,5 @@
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Maid = require(ReplicatedStorage.Packages.Maid)
+local MaidTypes = require(ReplicatedStorage.Packages.Maid.Types)
 
 export type SignalConnection = {
 	Disconnect: (self: any) -> ()
@@ -16,7 +16,7 @@ export type Replica = {
 	Children: {[Replica]: boolean?},
 	BoundInstance: Instance?,
 	OnClientEvent: {Connect: (self: any, listener: (...any) -> ()) -> SignalConnection},
-	Maid: typeof(Maid),
+	Maid: MaidTypes.Maid,
 
 	OnSet: (self: any, path: Path, listener: (new_value: any, old_value: any) -> ()) -> (SignalConnection),
 	OnWrite: (self: any, function_name: string, listener: (...any) -> ()) -> (SignalConnection),

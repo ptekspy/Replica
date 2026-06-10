@@ -1,5 +1,5 @@
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Maid = require(ReplicatedStorage.Packages.Maid)
+local MaidTypes = require(ReplicatedStorage.Packages.Maid.Types)
 
 export type Path = {string | number}
 
@@ -12,7 +12,7 @@ export type Replica = {
 	Children: {[Replica]: boolean?},
 	BoundInstance: Instance?,
 	OnServerEvent: {Connect: (self: any, listener: (Player, ...any) -> ()) -> ({Disconnect: (self: any) -> ()})},
-	Maid: typeof(Maid),
+	Maid: MaidTypes.Maid,
 
 	Set: (self: any, path: Path, value: any) -> (),
 	SetValues: (self: any, path: Path, values: {[string]: any}) -> (),
