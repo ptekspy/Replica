@@ -10,9 +10,4 @@ keywords = ["Replica", "Roblox"]
 files = ["src"]
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
-
-[dev-dependencies]
-Maid      = "ptekspy/maid@1.0.1"
-RateLimit = "ptekspy/ratelimit@1.0.3"
-Remote    = "ptekspy/remote@1.1.0"
-Signal    = "ptekspy/signal@1.1.1"
+exclude = ["scripts"]
