@@ -1,0 +1,12 @@
+[package]
+name = "ptekspy/replica"
+description = "Replica"
+version = "1.0.0"
+license = "Apache-2.0"
+authors = ["ptekspy"]
+repository = "https://github.com/ptekspy/Replica"
+homepage = "https://github.com/ptekspy/Replica"
+keywords = ["Replica", "Roblox"]
+files = ["src"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"

@@ -1,0 +1,9 @@
+{
+  "name": "Replica",
+  "tree": {
+    "$path": "src",
+    "DevPackages": {
+      "$path": "DevPackages"
+    }
+  }
+}
